@@ -1,0 +1,7 @@
+https://en.wikipedia.org/wiki/Large_language_model	What are LLMs - Wikipedia overview
+https://simonwillison.net/2026/Feb/25/present/	Simon's blog post about building Present
+https://docs.python.org/3/library/http.server.html	Python HTTP server docs
+https://upload.wikimedia.org/wikipedia/commons/thumb/4/4f/Felis_silvestris_catus_lying_on_rice_straw.jpg/1280px-Felis_silvestris_catus_lying_on_rice_straw.jpg	Image slide - cat photo
+https://paulgraham.com/startupideas.html	Paul Graham essay on startup ideas
+https://jsonplaceholder.typicode.com/	JSONPlaceholder - fake REST API for demos
+https://example.com/	The classic example.com
